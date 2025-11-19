@@ -18,6 +18,7 @@ body{
  position: sticky;
  top: 0;
  background-color: white;
+ z-index: 1;
 }
 .navbar__s1__title{
 
@@ -81,6 +82,13 @@ background-color: #881EC4;
 color: white;
 padding: 10px;
 border-radius: 30px;
+cursor: pointer;
+
+}
+.categories p:hover{
+    transition: 1s;
+    background-color: transparent;
+    color: #881EC4;
 
 }
 .sale-image{
@@ -103,8 +111,22 @@ border-radius: 30px;
     padding: 2%;
     top: 10%;
     left: 10%;
-    
+    animation-name: bounce;
+    animation-duration: 1s; 
+    opacity: 0;
+    animation-fill-mode: forwards;
 
+}
+@keyframes bounce {
+    0%{
+        opacity: 0;
+        transform:scale(0)
+
+    }
+    100%{
+        opacity: 1;
+        transform: scale(1);
+    }
     
 }
 .recommended{
